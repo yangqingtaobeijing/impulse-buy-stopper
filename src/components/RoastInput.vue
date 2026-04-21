@@ -67,6 +67,25 @@ h2 {
   margin: 0 auto;
 }
 
+.input-form input {
+  flex: 1;
+  border: 2px solid #d9d9d9;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 16px;
+}
+
+.input-form input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(168, 230, 207, 0.3);
+}
+
+.input-form button {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 @media (max-width: 600px) {
   .input-form {
     flex-direction: column;
